@@ -1,0 +1,53 @@
+# SOM-DLMP CV template outline (placeholders removed)
+
+Curriculum Vitae
+
+- Updated
+- Name, Credentials
+- 1. Personal Data
+- 2. Education
+- 3. Postgraduate Training
+- 4. Faculty Positions Held
+- 5. Hospital Positions Held
+- 6. Honors
+- 7. Board Certification
+- 8. Current License
+- 9. Diversity, Equity and Inclusion Activities (optional)
+- 10. Professional Organizations
+- 11. Education and Training Activities
+  - a) Didactic Teaching
+  - b) Thesis Committee Membership
+  - c) Mentorship
+  - d) Curriculum and Training Program Development
+  - e) Other
+- 12. Editorial Responsibilities
+  - a) Editorial Boards
+  - b) Ad Hoc Reviewing Responsibilities
+- 13. Special Responsibilities and Service
+  - a) International
+  - b) National
+  - c) Regional
+  - d) University of Washington
+- 14. Clinical Activities
+- 15. Research Funding
+  - a) Active
+  - b) Pending
+  - c) Past
+- 16. Bibliography
+  - a) Peer-reviewed journals
+  - b) MedEDP portal publications
+  - c) Book chapters
+  - d) Published books, videos, software
+  - e) Other publications
+  - f) Manuscripts under review -- include date of submission
+  - g) Abstracts (Associate and full Professors may limit to last 5 years)
+- 17. Talks and Presentations
+  - a. Invited Talks and Presentations (including CME presentations and abstracts accepted at conferences)
+    - International/National
+    - Regional
+    - Local
+  - b. Other Conference Presentations
+    - Oral Presentations
+    - Poster Presentations
+- 18. Other Employment
+  - Only include if gaps occur in activities listed above

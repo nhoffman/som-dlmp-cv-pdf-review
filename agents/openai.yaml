@@ -1,0 +1,4 @@
+interface:
+  display_name: "SOM-DLMP CV PDF Review"
+  short_description: "Review CV PDFs for SOM-DLMP template conformance"
+  default_prompt: "Review the provided CV PDF for conformance with the SOM-DLMP CV template outline and produce a conformance report listing only the sections needing correction, with required changes. Enforce chronological order (oldest → newest). Always write the report to a Markdown file under output/doc/cv-conformance/ and return the file path."
